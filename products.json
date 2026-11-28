@@ -1,16 +1,30 @@
 [
   {
-    "name": "Fermented Yeast Protein",
-    "site": "blinkit",
-    "url": "https://blinkit.com/prn/superyou-fermented-yeast-protein-chocolate/prid/696713",
-    "target": 2500,
+    "name": "bread 1",
+    "site": "instamart",
+    "url": "https://instamart.in/p/the-health-factory-whole-wheat-bread-zero-maida-YL7ZNQ4NVF",
+    "target": 45,
     "selector": ""
   },
   {
-    "name": "peanut butter",
-    "site": "instamart",
+    "name": "Tofu 2",
+    "site": "Zepto",
     "url": "https://instamart.in/p/pintola-all-natural-peanut-butter-crunchy-unsweetened-protein-gluten-free-vegan-cholesterol-free-A31NCMM9W7",
     "target": 400,
+    "selector": ""
+  }
+   {
+    "name": "Bread 2",
+    "site": "instamart",
+    "url": "https://instamart.in/p/harvest-gold-atta-bread-VTY0TGDW7X",
+    "target": 40,
+    "selector": ""
+  }
+   {
+    "name": "Tofu 1 ",
+    "site": "Zepto",
+    "url": "https://www.zepto.com/pn/pro-plant-tofu/pvid/73759732-0bb6-4228-8c03-81fc3fc45f4b",
+    "target": 39,
     "selector": ""
   }
 ]
