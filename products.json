@@ -7,10 +7,10 @@
     "selector": ""
   },
   {
-    "name": "Peanut Butter",
-    "site": "instamart",
-    "url": "https://instamart.in/p/pintola-all-natural-peanut-butter-crunchy-unsweetened-protein-gluten-free-vegan-cholesterol-free-A31NCMM9W7",
-    "target": 400,
+    "name": "Becko detergent",
+    "site": "zepto",
+    "url": "https://www.zepto.com/pn/beco-top-load-laundry-detergent-liquid-refill-pouch/pvid/5c343034-e568-4720-8c67-0a9a0c2d42ad",
+    "target": 380,
     "selector": ""
   },
   {
@@ -25,6 +25,20 @@
     "site": "zepto",
     "url": "https://www.zepto.com/pn/pro-plant-tofu/pvid/73759732-0bb6-4228-8c03-81fc3fc45f4b",
     "target": 39,
+    "selector": ""
+  },
+  {
+    "name": "Becko detergent",
+    "site": "instamart",
+    "url": "https://instamart.in/p/beco-power-up-natural-liquid-detergent-refill-pack-TUOO08OI6I",
+    "target": 400,
+    "selector": ""
+  },
+  {
+    "name": "Godrej FAB liquid",
+    "site": "blinkit",
+    "url": "https://blinkit.com/prn/godrej-fab-top-load-liquid-detergent-refill/prid/654061",
+    "target": 320,
     "selector": ""
   }
 ]
